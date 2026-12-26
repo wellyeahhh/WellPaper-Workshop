@@ -3,12 +3,25 @@
     "id": "ws-minecraft-sunset",
     "name": "Minecraft Sunset",
     "author": "wellyeah",
-    "description": "Атмосферный закат в Minecraft в качестве 1080p",
+    "description": "Атмосферный закат в Minecraft",
     "category": "Природа",
     "tags": ["Minecraft", "Видео", "1080p"],
     "fileSizeText": "6 МБ",
     "downloadUrl": "https://github.com/wellyeahhh/WellPaper-Workshop/raw/refs/heads/main/wallpapers/minecraft-sunset.1920x1080.mp4",
     "previewUrl": "https://github.com/wellyeahhh/WellPaper-Workshop/raw/main/previews/minecraft-sunset.jpg",
+    "fileExtension": ".mp4",
+    "kind": "Video"
+  },
+  {
+    "id": "ws-knight-pinkflowers",
+    "name": "Knight in Pink flowers",
+    "author": "wellyeah",
+    "description": "Рыцарь среди роз",
+    "category": "Природа",
+    "tags": ["Nature", "Видео", "1080p"],
+    "fileSizeText": "9 МБ",
+    "downloadUrl": "https://github.com/wellyeahhh/WellPaper-Workshop/raw/main/wallpapers/cyberpunk-city.mp4",
+    "previewUrl": "https://github.com/wellyeahhh/WellPaper-Workshop/raw/main/previews/cyberpunk-city.jpg",
     "fileExtension": ".mp4",
     "kind": "Video"
   }
